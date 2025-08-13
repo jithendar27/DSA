@@ -1,0 +1,56 @@
+[
+  {
+    "Day": "Day 1",
+    "Topic": "Sliding Window",
+    "Problem Name": "Maximum Average Subarray I",
+    "Link": "https://leetcode.com/problems/maximum-average-subarray-i/",
+    "Difficulty": "Easy",
+    "Status (\u2705/\u274c)": "",
+    "Notes": ""
+  },
+  {
+    "Day": "Day 1",
+    "Topic": "Sliding Window",
+    "Problem Name": "Longest Substring Without Repeating Characters",
+    "Link": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "Difficulty": "Medium",
+    "Status (\u2705/\u274c)": "",
+    "Notes": ""
+  },
+  {
+    "Day": "Day 1",
+    "Topic": "Sliding Window",
+    "Problem Name": "Permutation in String",
+    "Link": "https://leetcode.com/problems/permutation-in-string/",
+    "Difficulty": "Medium",
+    "Status (\u2705/\u274c)": "",
+    "Notes": ""
+  },
+  {
+    "Day": "Day 2",
+    "Topic": "Sliding Window",
+    "Problem Name": "Minimum Size Subarray Sum",
+    "Link": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+    "Difficulty": "Medium",
+    "Status (\u2705/\u274c)": "",
+    "Notes": ""
+  },
+  {
+    "Day": "Day 7",
+    "Topic": "Sorting",
+    "Problem Name": "Sort Colors",
+    "Link": "https://leetcode.com/problems/sort-colors/",
+    "Difficulty": "Medium",
+    "Status (\u2705/\u274c)": "",
+    "Notes": ""
+  },
+  {
+    "Day": "Day 14",
+    "Topic": "Contest Practice",
+    "Problem Name": "LeetCode Weekly Contest #400",
+    "Link": "https://leetcode.com/contest/weekly-contest-400",
+    "Difficulty": "Contest",
+    "Status (\u2705/\u274c)": "",
+    "Notes": ""
+  }
+]
